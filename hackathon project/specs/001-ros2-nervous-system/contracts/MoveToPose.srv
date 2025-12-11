@@ -1,0 +1,7 @@
+# Request: Specify a target pose and how long the movement should take.
+geometry_msgs/Pose target_pose
+float64 duration
+---
+# Response: Indicate if the movement was successfully initiated.
+bool success
+string status_message
